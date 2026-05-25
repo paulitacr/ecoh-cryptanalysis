@@ -1,0 +1,36 @@
+ALGORITME ECOH
+n = 16
+blen = 8, ilen = 4, clen = 4
+mlen = 48
+m = 108923
+Intents esperats = 256
+k = 2560
+Nombre d'experiments = 10
+
+Començant execució 1...
+Execució 1: col·lisió trobada després de 380 trials
+Començant execució 2...
+Execució 2: col·lisió trobada després de 224 trials
+Començant execució 3...
+Execució 3: col·lisió trobada després de 368 trials
+Començant execució 4...
+Execució 4: col·lisió trobada després de 281 trials
+Començant execució 5...
+Execució 5: col·lisió trobada després de 208 trials
+Començant execució 6...
+Execució 6: col·lisió trobada després de 368 trials
+Començant execució 7...
+Execució 7: col·lisió trobada després de 402 trials
+Començant execució 8...
+Execució 8: col·lisió trobada després de 108 trials
+Començant execució 9...
+Execució 9: col·lisió trobada després de 23 trials
+Començant execució 10...
+Execució 10: col·lisió trobada després de 338 trials
+
+RESULTATS FINALS
+Nombre de col·lisions trobades: 10
+Mínim trials: 23
+Màxim trials: 402
+Mitjana trials: 270.0
+Intents esperats: 256
